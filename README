@@ -1,0 +1,26 @@
+CS 370 Portfolio Reflection
+Pirate Intelligent Agent
+________________________________________
+Project Overview
+In this project, I developed an intelligent pirate agent capable of navigating a maze to reach a treasure before a human player. The project focused on applying reinforcement learning concepts, specifically deep Q learning, to a pathfinding problem.
+I was provided with a starter codebase that included the game environment, maze logic, and support classes such as experience replay and environment state handling. These files defined how the pirate agent interacts with the maze and enforced constraints on how the system could be changed.
+My primary contribution was implementing the Q training algorithm that controls how the agent learns from experience. I wrote the training loop that manages exploration and exploitation, stores experience data, updates Q values using a neural network, and evaluates agent performance over time. 
+I also configured action filtering so the agent only selects valid moves and integrated a target network to improve training stability. Through debugging and iteration, I ensured the code ran correctly, learned effectively, and met the project specifications.
+________________________________________
+Connecting Course Learning to Computer Science
+What do computer scientists do and why does it matter?
+Computer scientists design, analyze, and improve systems that solve complex problems using computation. This includes creating algorithms, building intelligent systems, and evaluating how technology affects users and society. 
+In this course, I applied those skills by developing an intelligent agent that learns from its environment rather than relying on hard coded rules. This matters because many real world problems such as robotics, logistics, recommendation systems, and autonomous navigation require systems that can adapt to changing conditions instead of following static instructions.
+________________________________________
+How do I approach a problem as a computer scientist?
+Throughout this course, I learned to approach problems by breaking them down into clear components such as defining the environment, naming available actions, setting up goals, and selecting proper algorithms. For the pirate agent, this meant framing the maze as a reinforcement learning environment with states, actions, and rewards.
+I evaluated solutions incrementally, diagnosed errors using logs and outputs, and refined the system until it behaved as expected. This structured and iterative approach reflects how computer scientists solve problems in professional settings by experimenting, analyzing results, and improving designs over time.
+________________________________________
+What are my ethical responsibilities to the end user and the organization?
+Developing intelligent systems comes with ethical responsibilities. As a computer scientist, I must consider how algorithms make decisions and how those decisions affect users. Reinforcement learning systems can develop unintended behaviors if reward structures are poorly designed or biased, which highlights the importance of careful testing and transparency.
+Additionally, organizations rely on developers to build systems that are dependable, fair, and secure. This project reinforced the importance of designing AI systems that behave predictably, respect user trust, and align with organizational goals while minimizing potential harm.
+________________________________________
+Final Reflection
+This project strengthened my understanding of reinforcement learning, neural networks, and intelligent agents. It also helped me develop practical skills in debugging, algorithm design, and reflective analysis. 
+Including this project in my portfolio shows my ability to apply theoretical computer science concepts to real world problems and communicate my work clearly to both technical and nontechnical audiences.
+
